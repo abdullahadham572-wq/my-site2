@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>معرض أعمالي</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 0;
+        text-align: center;
+        transition: background 0.3s, color 0.3s;
+    }
+
+    header {
+        background: #111;
+        color: white;
+        padding: 30px;
+        font-size: 26px;
+        animation: fadeDown 1s ease;
+    }
+
+    .toggle {
+        margin: 15px;
+        padding: 10px 15px;
+        border: none;
+        cursor: pointer;
+        background: #333;
+        color: white;
+        border-radius: 5px;
+    }
+
+    section {
+        max-width: 1000px;
+        margin: 20px auto;
+        padding: 30px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        transition: transform 0.3s, background 0.3s, color 0.3s;
+        animation: fadeUp 0.8s ease;
+    }
+
+    section:hover {
+        transform: translateY(-6px);
+    }
+
+    h2 {
+        margin-bottom: 15px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+    }
+
+    .card {
+        background: #eee;
+        padding: 15px;
+        border-radius: 10px;
+        transition: transform 0.3s, background 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        background: #ddd;
+    }
+
+    form input, form textarea {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+
+    .btn {
+        background: #28a745;
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+    }
+
+    .btn:hover {
+        background: #218838;
+    }
+
+    footer {
+        background: #111;
+        color: white;
+        padding: 15px;
+        margin-top: 20px;
+    }
+
+    /* Dark Mode */
+    .dark {
+        background: #121212;
+        color: white;
+    }
+
+    .dark section {
+        background: #222;
+        color: white;
+    }
+
+    .dark .card {
+        background: #333;
+    }
+
+    /* أنيميشن */
+    @keyframes fadeDown {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<header>معرض أعمالي</header>
+
+<button class="toggle" onclick="toggleDark()">Dark Mode</button>
+
+<!-- تعريف -->
+<section>
+    <h2>تصميم مواقع احترافية</h2>
+    <p>
+        أقدم تصميم وتطوير مواقع ويب متجاوبة مع جميع الأجهزة.  
+        كود نظيف – تصميم عصري – تجربة مستخدم مريحة.
+    </p>
+</section>
+
+<!-- الخدمات -->
+<section>
+    <h2>الخدمات</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>تصميم مواقع</h3>
+            <p>مواقع متجاوبة واحترافية.</p>
+        </div>
+        <div class="card">
+            <h3>Landing Pages</h3>
+            <p>صفحات لجذب العملاء.</p>
+        </div>
+        <div class="card">
+            <h3>معارض أعمال</h3>
+            <p>تصميم معارض احترافية.</p>
+        </div>
+    </div>
+</section>
+
+<!-- معرض أعمال -->
+<section>
+    <h2>معرض الأعمال</h2>
+    <div class="grid">
+        <div class="card">Landing Page</div>
+        <div class="card">معرض أعمال</div>
+        <div class="card">متجر إلكتروني</div>
+        <div class="card">صفحة شركة</div>
+    </div>
+</section>
+
+<!-- تواصل -->
+<section>
+    <h2>تواصل معي</h2>
+    <form>
+        <input type="text" placeholder="اسمك">
+        <input type="email" placeholder="بريدك">
+        <textarea placeholder="رسالتك"></textarea>
+        <button class="btn" type="submit">إرسال</button>
+    </form>
+</section>
+
+<footer>
+    &copy; 2026 - معرض أعمال
+</footer>
+
+<script>
+    function toggleDark() {
+        document.body.classList.toggle("dark");
+    }
+</script>
+
+</body>
+</html>
